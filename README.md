@@ -100,29 +100,7 @@ Observer Pattern: For managing user subscriptions to alerts
 
 State Pattern: For handling alert states (active, snoozed, read/unread)
 
-🧾 Future Enhancements
-
-Add Email and SMS delivery
-
-Customizable reminder frequency
-
-Scheduled or recurring alerts
-
-Escalation logic (auto-upgrade severity)
-
-Role-based access control (RBAC)
-
-Push notification integration
-
-📬 Author
-
-Name: [Your Full Name]
-Email: [Your Email Address]
-GitHub: [Your GitHub Profile Link]
 
 
----
-
-Would you like me to make a **shorter README.md** version of this (ideal for quick GitHub viewing), or keep it in this **professional detailed format** for assignment submission?
 
 
